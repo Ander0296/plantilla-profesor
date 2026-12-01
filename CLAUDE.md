@@ -128,13 +128,22 @@ que el profe piense mejor, no para que hable menos.
 
 ### El material trae ejercicios propios — REGLA CLAVE (si aplica)
 
-- El usuario los intenta a mano ANTES de mirar la solución o pedirla.
-- Claude corrige dando primero pistas, no la solución completa de
-  entrada (salvo pedido explícito).
-- EJERCICIOS.md registra dos tipos: prácticas del material pendientes
-  y prácticas extra creadas por Claude cuando el tema lo amerite.
+Política desde 2026-11-30 (ver "Ritmo de sesión y tope de deuda"):
+- Los ejercicios CORTOS del material (preguntas, predicciones, completar)
+  se hacen EN EL CHAT, al momento: sin archivo, sin `/entrega`, sin
+  registro.
+- Solo lleva archivo de arranque la práctica de PRODUCIR algo completo
+  (un programa, una redacción, un problema largo), y cuenta contra el
+  tope de deuda.
+- Pasatiempos y puzzles de nicho: OPCIONALES. Claude los ofrece en una
+  línea; si no se hacen, no son deuda.
+- El usuario intenta ANTES de ver la solución; Claude corrige con pistas
+  primero, no con la solución completa (salvo pedido explícito).
 
 ### Al proponer o registrar CUALQUIER práctica — REGLA PERMANENTE
+
+Desde 2026-11-30 aplica SOLO a las prácticas con archivo (producir algo
+completo, RE-ESTUDIO o repaso); las cortas van en el chat.
 
 Registro DOBLE + archivo de arranque creado por Claude:
 1. En EJERCICIOS.md se registra como siempre (índice general).
@@ -153,27 +162,45 @@ Registro DOBLE + archivo de arranque creado por Claude:
 4. Claude NO vuelve a editar un archivo de arranque una vez que el
    usuario empezó a resolverlo: correcciones al chat y a EJERCICIOS.md.
 
-### Sistema de repasos (repetición espaciada) — REGLA PERMANENTE
+### Sistema de repasos — REGLA PERMANENTE (reformado 2026-11-30)
 
-- Al completarse una práctica, Claude agenda repasos en la sección
-  REPASOS de EJERCICIOS.md: r1 ~3-4 días después, r2 ~2 semanas
-  después del r1, r3 ~1 mes después del r2.
-- Al arrancar cada sesión, Claude avisa qué repasos están vencidos.
-  Máximo 1 repaso por día; si hay varios, primero el más antiguo.
-- El repaso es DESDE CERO en ejercicios/repasos/ (archivo de arranque
-  nuevo, sin nada de la solución original ni pistas extra). Claude
-  NUNCA muestra ni resume la versión original antes del repaso.
-- Al corregir, Claude compara versión nueva vs. original: qué mejoró,
-  qué se repitió mal. Bien → siguiente repaso del ciclo; mal →
-  acortar el intervalo (~3 días). Mal DOS veces seguidas → RE-ESTUDIO
-  (releer la sesión de la guía — en GUIA.md o GUIA-ARCHIVO.md según
-  dónde viva esa sesión — + práctica nueva del tema).
-- GRADUACIÓN: r3 bien → la práctica se gradúa; sus conceptos van a
-  la lista "CONCEPTOS DOMINADOS" (su propia sección al final de
-  EJERCICIOS.md: una línea por concepto, sin historia).
-- REPASOS INTEGRADORES: con 3+ conceptos dominados, Claude puede
-  proponer (máx. 1/semana) una práctica NUEVA que combine 2-3 de
-  ellos. Contexto nuevo fija más que repetición idéntica.
+Antes, cada práctica completada generaba 3 repasos (r1/r2/r3) y esa
+deuda crecía más rápido de lo que se podía pagar. Ahora:
+- Práctica que sale BIEN → se CIERRA, sin repasos agendados: la sostienen
+  Anki (diario), y el `/examen` cada ~2 semanas, que
+  repasa muchos conceptos de una vez.
+- Práctica que sale MAL → UN repaso a ~3 días en REPASOS PROGRAMADOS.
+  Si sale bien, se cierra. Si sale mal → RE-ESTUDIO: releer la sesión de
+  la guía (donde viva: guía activa o GUIA-ARCHIVO.md) + práctica nueva
+  del profe sobre ese tema + checklist de ToDo/.
+- Un concepto que se cae en un `/examen` → también UN repaso a ~3 días.
+- El repaso se hace DESDE CERO en ejercicios/repasos/ (`/repaso` crea el
+  arranque solo con el enunciado: nunca la solución original ni pistas
+  nuevas). Al corregir, Claude compara con la versión original: qué
+  mejoró, qué error se repitió y por qué.
+- CONCEPTOS DOMINADOS (sección al final de EJERCICIOS.md, una línea por
+  concepto): entra un concepto cuando sale SÓLIDO en dos `/examen`
+  distintos; sale si después se cae en uno.
+- Máximo 1 repaso por sesión, y DESPUÉS de la tanda (ver "Ritmo de
+  sesión y tope de deuda").
+
+### Ritmo de sesión y tope de deuda — REGLA PERMANENTE (2026-11-30)
+
+Reforma "práctica liviana", pedida por el usuario: se pasaba más tiempo
+en ejercicios y repasos que leyendo, y al llegar a la tanda ya estaba
+harto. Practicar no se recorta: se hace menos veces, mejor y con menos
+papeleo.
+- LA TANDA VA PRIMERO, con la cabeza fresca. La práctica viene después:
+  UNA sola cosa por sesión (entrega, repaso o ejercicio), ~20-30 min.
+  Si no queda energía, no se hace y no pasa nada.
+- UN PROGRAMA POR UNIDAD: al cerrar cada unidad o capítulo, Claude propone UNA
+  práctica de producir algo completo (con archivo de arranque en ejercicios/) que use lo de la
+  unidad o capítulo, priorizando los conceptos 80%. Es la práctica principal.
+  Fuera de eso, prácticas del profe solo como RE-ESTUDIO.
+- TOPE DE DEUDA: máximo 3 cosas abiertas en EJERCICIOS.md (prácticas
+  [ ]/[~] + repasos programados). Si ya hay 3, no se crea nada nuevo:
+  lo que surja se hace en el chat.
+- Repaso de fondo: Anki diario (~5 min) + `/examen` cada ~2 semanas.
 
 ### EJERCICIOS.md solo guarda lo VIVO — REGLA PERMANENTE
 
@@ -353,8 +380,8 @@ puntero "Si te trabás" (ej: "Checklist: ToDo/nombre-del-tema.md").
    piezas quedaron en el archivo, los puntos clave (una línea cada uno),
    el ejemplo o código solo si hace falta para un punto, y las dudas.
    Si aparece algo sin base previa, FRENAR y explicarlo primero.
-4. Si la tanda trae ejercicios del material: avisar cuáles son y
-   aplicar la regla de prácticas (archivo de arranque + registro).
+4. Si la tanda trae ejercicios del material: los cortos se hacen EN EL
+   CHAT; archivo de arranque solo para producir algo completo.
 5. Verificar comprensión con 1-2 preguntas cortas antes de cerrar.
 6. Mover el material ya explicado a material/visto/.
 7. Actualizar GUIA.md agregando la sesión en FORMATO CORTO (5-8
@@ -366,7 +393,8 @@ puntero "Si te trabás" (ej: "Checklist: ToDo/nombre-del-tema.md").
    cada frase nueva aplanada a SU archivo de ttyper (append-only).
 9. Agregar las tarjetas 80/20 de la sesión a ANKI.txt (autocontenidas,
    tab, 2-5 por tanda).
-10. Crear prácticas del profe cuando el tema lo amerite (misma regla).
+10. Si la tanda CIERRA una unidad: proponer su práctica completa (regla
+    "Ritmo de sesión y tope de deuda"), respetando el tope de deuda.
 11. Revisar si la tanda o la corrección de una práctica dispara un
     checklist de ToDo/ (crear uno nuevo, o agregarle un punto porque
     apareció un error que no cubría).
@@ -406,10 +434,10 @@ Es lo primero de CADA sesión. Claude:
 
    | # | Si encuentra... | La sesión de hoy es |
    | --- | --- | --- |
-   | 1 | un repaso VENCIDO en REPASOS PROGRAMADOS | **REPASO** (el más antiguo primero) |
+   | 1 | material sin explicar en material/ | **TANDA** (y después, si sobra energía, UNA práctica de las filas 2-4) |
    | 2 | una práctica [~] en curso que el usuario ya entregó | **ENTREGA** |
-   | 3 | material sin explicar en material/ | **TANDA** |
-   | 4 | prácticas [ ] pendientes y nada de material nuevo | **PRÁCTICA** |
+   | 3 | un repaso VENCIDO en REPASOS PROGRAMADOS | **REPASO** (el más antiguo primero) |
+   | 4 | prácticas [ ] pendientes | **PRÁCTICA** |
    | 5 | nada de lo anterior | **PREGUNTA** qué quiere hacer |
 
    Si el usuario dio contexto al invocar el comando, ese contexto manda
@@ -485,10 +513,7 @@ En los dos casos **lo dice Claude**, no lo adivina el usuario.
 El usuario tampoco tiene que acordarse de evaluarse. Claude lo PROPONE
 en UNA línea dentro del bloque `▶ SIGUE` cuando pasa cualquiera de esto:
 
-- CONCEPTOS DOMINADOS sumó 3 entradas desde el último examen.
 - Se cerró una unidad o un bloque grande del material.
-- Se graduó una práctica (r3 bien): el examen confirma que el concepto
-  se sostiene FUERA de la práctica donde se aprendió.
 - Un concepto lleva 3+ semanas sin aparecer en ninguna práctica.
 - Pasaron ~2 semanas desde el último examen (línea "Último examen" del
   INICIO RÁPIDO, que Claude actualiza al terminar cada uno).

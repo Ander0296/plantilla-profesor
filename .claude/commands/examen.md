@@ -30,10 +30,12 @@ Si no te dije de qué, elegí 2-3 conceptos de CONCEPTOS DOMINADOS en
    error es la información.
 
 **Al terminar**, tabla de una línea por concepto: sólido / flojo / no está.
+Cada concepto SÓLIDO por segunda vez (en dos exámenes distintos) pasa a
+CONCEPTOS DOMINADOS.
 Y por cada "flojo" o "no está":
 - volvé a agendar su repaso en `EJERCICIOS.md` con intervalo corto (~3 días),
-  aunque ya se hubiera graduado — un concepto que se cae en frío no está
-  dominado, y CONCEPTOS DOMINADOS tiene que decir la verdad;
+  y si estaba en CONCEPTOS DOMINADOS, sacalo de ahí — un concepto que se cae
+  en frío no está dominado;
 - si el fallo fue mecánico (algo que se verifica mirando el trabajo), creá o
   actualizá el checklist de `ToDo/` que corresponda.
 

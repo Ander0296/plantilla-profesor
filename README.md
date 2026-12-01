@@ -212,8 +212,9 @@ guía y me lo pasa el profe ya escrito.
 
 ### PASO 5 — entrego lo que traigo hecho `[CLAUDE]`
 
-Si terminé una práctica, va **antes** que el material nuevo: el prompt ya
-relleno está al final del archivo de arranque, lo copio de ahí.
+**El material nuevo va primero**, con la cabeza fresca. Si después me queda
+energía, hago UNA práctica: si terminé una, la entrego (el prompt ya relleno
+está al final del archivo de arranque, lo copio de ahí).
 
 ```
 /entrega la práctica 3 está en ejercicios/p03, la probé y funciona
@@ -284,9 +285,7 @@ El profe siempre tiene que poder contestarla con un bloque `▶ SIGUE`.
 No tengo que acordarme: me lo propone él, en una línea, cuando pasa alguna de
 estas. Si digo que no, no insiste.
 
-- Sumé 3 conceptos nuevos a la lista de dominados.
 - Cerré una unidad del material.
-- Se graduó una práctica (pasó su tercer repaso).
 - Pasaron ~2 semanas sin ningún examen.
 - Contesté algo con la palabra correcta pero sonó recitado.
 
@@ -316,8 +315,13 @@ Solo para retomar el MISMO día. Día nuevo = sesión nueva.
    cosas dichas antes o se pone lento, se lo digo: esa es la señal de
    contexto saturado y se corta igual.
 6. Los ejercicios que trae el propio material SIEMPRE los intento a
-   mano ANTES de mirar la solución o pedírsela a Claude.
-7. Los repasos se hacen DESDE CERO, sin mirar mi versión original.
+   mano ANTES de mirar la solución. Los cortos los contesto en el chat,
+   al momento; solo lo que es producir algo completo tiene archivo.
+7. **Práctica liviana**: material primero; una práctica por sesión como
+   máximo; una práctica completa por unidad; repaso solo de lo que me
+   salió mal (y desde cero, sin mirar mi versión original); nunca más de
+   3 cosas abiertas. Lo que salió bien lo sostienen Anki y el `/examen`
+   cada ~2 semanas.
 8. `material/` NUNCA va a git (copyright; ya está en `.gitignore`).
    El profe lo verifica antes de cada commit.
 9. El número de sesión solo avanza. Varias sesiones en un día es lo

@@ -19,8 +19,8 @@ Recordá:
    - si "Último triage" tiene más de 7 días (o dice "nunca") →
      sugerime `/pendientes`;
    - si se cumple algún disparador de `/examen` (regla "Cuándo proponer
-     /examen" de CLAUDE.md: 3 conceptos dominados nuevos, unidad
-     cerrada, práctica graduada, ~2 semanas sin examen) → sugerímelo,
+     /examen" de CLAUDE.md: unidad
+     cerrada, ~2 semanas sin examen) → sugerímelo,
      diciendo de qué conceptos sería.
 5. Cerrás con el bloque `▶ SIGUE`, que empieza con el `/rename` de
    ESTA sesión copiado tal cual de la línea **PRÓXIMA SESIÓN** del

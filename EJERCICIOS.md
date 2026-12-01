@@ -38,13 +38,13 @@ Arranque: ejercicios/repasos/... (desde cero, sin mirar el original)
 (todavía no hay prácticas — se agregan a partir de la sesión #01)
 
 # ============================================================
-# REPASOS PROGRAMADOS (r1 ~3 días, r2 ~2 semanas, r3 ~1 mes)
+# REPASOS PROGRAMADOS (solo de lo que salió MAL: UNO a ~3 días)
 # ============================================================
 
 (vacío por ahora)
 
 # ============================================================
-# CONCEPTOS DOMINADOS (entran al graduarse una práctica con r3 bien)
+# CONCEPTOS DOMINADOS (entra un concepto SÓLIDO en dos /examen distintos)
 # ============================================================
 
 - (vacío por ahora)

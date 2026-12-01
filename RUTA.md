@@ -8,7 +8,8 @@ mantiene después. Los detalles finos de cada fase se definen AL LLEGAR.
 
 - Las sesiones numeradas, Engram, GUIA.md y EJERCICIOS.md.
 - Yo hago toda la práctica a mano; Claude explica, corrige y guía.
-- Los repasos espaciados (evolucionan a integradores, no desaparecen).
+- Los repasos: Anki diario + `/examen` cada ~2 semanas + UN repaso de lo
+  que sale mal ("práctica liviana").
 - git lo maneja el profe: pull al abrir, commit + push al cerrar.
 - Todo en español; lo citado en otro idioma, traducido al lado.
 
@@ -27,8 +28,7 @@ material al lado.
   según el tema — ej: app completa, conversación real, pieza tocada
   de punta a punta, examen de práctica cronometrado}}
 - Evaluación simulada #1 con Claude (preguntas/desafíos del tema).
-- Los repasos individuales restantes se terminan acá; después, solo
-  integradores.
+- Lo que quede abierto en EJERCICIOS.md se cierra acá.
 
 ## FASE 3 — Mundo real / profundización
 

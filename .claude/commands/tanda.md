@@ -21,8 +21,9 @@ Read: ya lo tenés cargado), respetando el presupuesto de contexto:
 3. En el chat NO repitas la traducción: qué piezas quedaron, los puntos
    clave en una línea cada uno y lo que haga falta para entender. Si
    algo no tiene base previa, frená y explicá la base primero.
-4. Si la tanda trae ejercicios del material, avisame cuáles son y
-   creales su archivo de arranque.
+4. Si la tanda trae ejercicios del material, los cortos hacémelos EN EL
+   CHAT; archivo de arranque solo para producir algo completo. Si la
+   tanda cierra la unidad, proponé su práctica completa.
 5. Verificá que entendí con 1-2 preguntas cortas antes de cerrar.
 
 Cuando termines de explicar, en el mismo turno:
