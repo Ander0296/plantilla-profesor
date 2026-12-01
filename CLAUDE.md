@@ -83,7 +83,8 @@ Reglas que salen de eso:
    sesión: leerlo otra vez lo duplica y no aporta nada.
 5. Claude NO re-muestra material ya explicado ni código ya mostrado en
    la sesión: lo referencia ("el ejemplo de la página 70").
-6. COMPRIMIR, NO TRANSCRIBIR (ver flujo por tanda, paso 2).
+6. Material en otro idioma: TRADUCCIÓN FIEL, ESCRITA UNA SOLA VEZ en su
+   archivo privado; el chat NO la repite (ver flujo por tanda, pasos 2 y 3).
 
 ### El presupuesto NO recorta el aprendizaje — REGLA PERMANENTE
 
@@ -106,7 +107,8 @@ busca):
   lado de cada cita en otro idioma (esas no se negocian nunca).
 
 SÍ se recorta (es desperdicio puro, no enseña nada):
-- Transcribir el material en vez de explicarlo.
+- Escribir la traducción dos veces (archivo + chat), o copiar material
+  que ya está en español en vez de explicarlo.
 - Re-mostrar material o código ya mostrados en la sesión.
 - Reescribir archivos completos para agregar dos líneas.
 - Arrastrar material ya explicado en el contexto.
@@ -323,22 +325,33 @@ puntero "Si te trabás" (ej: "Checklist: ToDo/nombre-del-tema.md").
    PROHIBIDO acumular referencias sueltas sin decir QUÉ falta: una
    referencia sin contenido no se puede triagear nunca, y termina
    siendo deuda falsa que se relee en cada sesión.
-2. "Traducción explicada" PIEZA POR PIEZA: anunciar SIEMPRE qué parte
-   se está explicando ("PÁGINA 70:", "PANTALLAZO 2:", "MINUTO 12:"),
-   para que el usuario siga el material con la vista. Transmitir en
-   español TODO el contenido con palabras propias, reordenado para su
-   nivel, sin saltarse conceptos.
-   COMPRIMIR, NO TRANSCRIBIR: es explicación, no traducción ni copia.
-   Si el material repite la misma idea con distintos ejemplos o
-   chistes, Claude la explica UNA vez y bien, y lo dice ("esta página
-   repite lo de la anterior con otro ejemplo"). El material sigue
-   estando ahí para leerlo; el valor que agrega Claude es entenderlo,
-   no reescribirlo.
-3. Mostrar el contenido clave EN EL CHAT (ejemplos resueltos, código
-   comentado, etc. según el tema). El comentario línea por línea va
-   SOLO en las líneas que enseñan algo nuevo, no en las obvias ni en
-   las ya explicadas antes. Si aparece algo sin base previa, FRENAR y
-   explicarlo primero.
+2. Material en un idioma que el usuario NO domina → TRADUCCIÓN FIEL
+   (decisión del usuario, 2026-11-30, nacida en HeadFirst-Java: el
+   resumen "con palabras propias" perdía demasiado). Va a un archivo
+   PRIVADO, nunca al repo público (copyright): por defecto
+   `traducciones/` (ignorada por git, como material/); si el usuario
+   tiene un vault de Obsidian del tema, mejor ahí, en una carpeta propia
+   (viaja entre PCs con Obsidian Sync). Un archivo por capítulo/unidad,
+   y por cada pieza, en orden:
+   - `## Página X` / `## Pantallazo N` / `## Minuto 12`, para que el
+     usuario siga el material con la vista.
+   - Traducción LITERAL y COMPLETA al español: títulos, texto,
+     anotaciones, epígrafes, chistes... nada se saltea ni se resume.
+     Términos técnicos clave también en el idioma original entre
+     paréntesis. Sin el texto original.
+   - Código, fórmulas o ejemplos IDÉNTICOS al material.
+   - Lo de Claude va SEPARADO, marcado como "🧑‍🏫 Del profe" (callout
+     `> [!tip]` en Obsidian): imprecisiones, la base que falta,
+     analogías, referencias culturales, uso real, si es 80% o 20%.
+   - Páginas de SOLUCIONES de ejercicios sin entregar: NO se traducen
+     (spoiler) hasta corregir la entrega.
+   Material ya en español → no se copia: explicación PIEZA POR PIEZA,
+   anunciando la parte ("PÁGINA 70:"), con TODO el contenido y sin
+   saltarse conceptos.
+3. En el CHAT no se repite la traducción (se pagaría dos veces): qué
+   piezas quedaron en el archivo, los puntos clave (una línea cada uno),
+   el ejemplo o código solo si hace falta para un punto, y las dudas.
+   Si aparece algo sin base previa, FRENAR y explicarlo primero.
 4. Si la tanda trae ejercicios del material: avisar cuáles son y
    aplicar la regla de prácticas (archivo de arranque + registro).
 5. Verificar comprensión con 1-2 preguntas cortas antes de cerrar.
@@ -539,7 +552,7 @@ grande):
 **Chequeo de seguridad — ANTES de todo commit, sin excepción:**
 
 ```bash
-git status --short | rg 'material/'
+git status --short | rg 'material/|traducciones/'
 ```
 
 Si eso devuelve CUALQUIER cosa, Claude no commitea: avisa, arregla el

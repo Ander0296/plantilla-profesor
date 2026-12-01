@@ -13,12 +13,14 @@ Aplicá el **flujo por tanda** completo de CLAUDE.md (no lo leas con
 Read: ya lo tenés cargado), respetando el presupuesto de contexto:
 
 1. Leé el material de la tanda en orden de nombre.
-2. Explicámelo PIEZA POR PIEZA, anunciando siempre cuál ("PÁGINA 70:",
-   "PANTALLAZO 2:") para que lo pueda seguir con la vista. En español,
-   con palabras propias, COMPRIMIENDO — no transcribiendo. Si algo no
-   tiene base previa, frená y explicá la base primero.
-3. Mostrame el contenido clave en el chat, comentado solo donde enseña
-   algo nuevo.
+2. Si el material está en un idioma que no domino: TRADUCÍ FIEL Y
+   COMPLETO cada pieza a su archivo privado (`traducciones/` o el vault
+   del tema; flujo, paso 2), con `## Página X`, sin saltear nada, el
+   código idéntico y tus aportes aparte como "🧑‍🏫 Del profe". Si ya
+   está en español, explicámelo pieza por pieza sin saltear conceptos.
+3. En el chat NO repitas la traducción: qué piezas quedaron, los puntos
+   clave en una línea cada uno y lo que haga falta para entender. Si
+   algo no tiene base previa, frená y explicá la base primero.
 4. Si la tanda trae ejercicios del material, avisame cuáles son y
    creales su archivo de arranque.
 5. Verificá que entendí con 1-2 preguntas cortas antes de cerrar.

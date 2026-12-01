@@ -3,6 +3,9 @@
 # carpeta completa, así que cubre cualquier formato que se deje adentro.
 material/
 
+# Traducción fiel del material (copyright — NUNCA subir)
+traducciones/
+
 # Archivos locales de herramientas
 .codegraph/
 .claude/settings.local.json
