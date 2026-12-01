@@ -331,8 +331,9 @@ puntero "Si te trabás" (ej: "Checklist: ToDo/nombre-del-tema.md").
    PRIVADO, nunca al repo público (copyright): por defecto
    `traducciones/` (ignorada por git, como material/); si el usuario
    tiene un vault de Obsidian del tema, mejor ahí, en una carpeta propia
-   (viaja entre PCs con Obsidian Sync). Un archivo por capítulo/unidad,
-   y por cada pieza, en orden:
+   (viaja entre PCs con Obsidian Sync). UN SOLO archivo
+   (`Tanda actual.md`) que cada tanda REESCRIBE entero: una sola
+   traducción viva, no una pila. Por cada pieza, en orden:
    - `## Página X` / `## Pantallazo N` / `## Minuto 12`, para que el
      usuario siga el material con la vista.
    - Traducción LITERAL y COMPLETA al español: títulos, texto,

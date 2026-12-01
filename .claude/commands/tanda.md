@@ -14,8 +14,8 @@ Read: ya lo tenés cargado), respetando el presupuesto de contexto:
 
 1. Leé el material de la tanda en orden de nombre.
 2. Si el material está en un idioma que no domino: TRADUCÍ FIEL Y
-   COMPLETO cada pieza a su archivo privado (`traducciones/` o el vault
-   del tema; flujo, paso 2), con `## Página X`, sin saltear nada, el
+   COMPLETO cada pieza REESCRIBIENDO entero el único archivo privado
+   `Tanda actual.md` (en `traducciones/` o el vault del tema; flujo, paso 2), con `## Página X`, sin saltear nada, el
    código idéntico y tus aportes aparte como "🧑‍🏫 Del profe". Si ya
    está en español, explicámelo pieza por pieza sin saltear conceptos.
 3. En el chat NO repitas la traducción: qué piezas quedaron, los puntos
